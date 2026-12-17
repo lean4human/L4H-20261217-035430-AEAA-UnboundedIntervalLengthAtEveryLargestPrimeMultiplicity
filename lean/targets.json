@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-035430-AEAA-UnboundedIntervalLengthAtEveryLargestPrimeMultiplicity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6767d3750cd00702d1aa86c423ac7368074e63980a984f4abbcb8c911e10247f",
+      "source": {
+        "revision": "0b1f053438342414511f16103d0691ad55004bb1",
+        "path": "README.md",
+        "sha256": "1b7552dff802bb17446d0dc126aa86add3369c7e19fadde22f7a8a1c08926778",
+        "authors": [
+          "T. F. Bloom (Erdős Problems index editor)"
+        ],
+        "locator": "20 October 2025 revision, end of the heuristic paragraph for the second question on unbounded interval length, immediately after the link to Problem 383.",
+        "prior_credit": "T. F. Bloom is credited for the index. The individual first proposer of the generalization is unverified. Stijn Cambie supplied the heuristic for the second question and reported a finite example of multiplicity three. Paul Erdős and Ronald L. Graham recorded the base question at multiplicity at least two."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $r\\in\\mathbb{N}$ with $r\\ge 2$ and every $k\\in\\mathbb{N}$, do there exist endpoints $u,v$ satisfying the assumptions for which $v-u\\ge k$ and $P(\\pi(u,v))^r\\mid\\pi(u,v)$?",
+          "title": "Erdős Problem 382 on arbitrarily long intervals for every minimum multiplicity of the largest prime factor",
+          "value": "The formal statement quantifies over a minimum exponent and a length threshold so that an affirmative answer must give an interval for every pair of thresholds."
+        },
+        "zh": {
+          "statement": "对每个满足 $r\\ge 2$ 的自然数 $r$ 和每个自然数 $k$，是否存在满足下列条件的端点 $u,v$，使得 $v-u\\ge k$ 且 $P(\\pi(u,v))^r\\mid\\pi(u,v)$？",
+          "title": "埃尔德什第 382 题中，连乘积的最大素因子达到任意给定重数下界时，区间能否任意长？",
+          "value": "形式命题对重数下界和长度下界逐一量化。肯定解答须对每一对下界给出一个区间。"
+        }
+      }
+    }
+  }
 }
